@@ -1,0 +1,33 @@
+body{
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: grey;
+  color: indigo;
+  text-align: center;
+  font-size: 25px;
+}
+.lengths{
+   display: flex;
+  align-items: center;
+  justify-content: center;
+}
+button {
+  background-color: #ccf;
+  color: purple;
+  cursor: pointer;
+  font-size: 15px;
+  padding: 10px 15px;
+  margin: 10px;
+}
+.timer-wrapper{
+  border: 5px solid green;
+  border-radius: 30px;
+  display: inline-block;
+  padding: 20px 150px;
+  margin-top: 20px;
+  align-items: center
+}
+#time-left{
+  font-size: 50px;
+}
